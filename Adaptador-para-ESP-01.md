@@ -32,4 +32,4 @@ Agora solde o conector femea em como na figura abaixo:
 
 [![femaleheader](https://raw.githubusercontent.com/wiliamsouza/circuits/master/esp8266/breadboard_adapter/female_header.png)](https://github.com/wiliamsouza/circuits/tree/master/esp8266/breadboard_adapter)
 
-Pronto! Agora vocẽ já pode continuar com o [tutoria do ESP8266](https://gist.github.com/wiliamsouza/d5728eb23b5029a35b60)
+Pronto! Agora vocẽ já pode continuar com o [tutoria do ESP8266](https://github.com/Garagem-Hacker/senseiot/wiki/ESP8266)
