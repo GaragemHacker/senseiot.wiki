@@ -6,6 +6,26 @@ ser feita pelo `Gerenciador de placas`. Este tutorial vai guiar você por este p
 final você terá suporte a programação e upload de firmware no seu Arduino IDE.
 
 
+Dependências
+------------
+
+Você vai precisar do Java.
+
+Para ver se você já tem instalado rode `java -version`:
+
+```
+java version "1.8.0_60"
+Java(TM) SE Runtime Environment (build 1.8.0_60-b27)
+Java HotSpot(TM) 64-Bit Server VM (build 25.60-b23, mixed mode)
+```
+
+Caso não veja uma saída para o comando acima instale usando:
+
+```
+sudo apt-get install openjdk-8-jre
+```
+
+
 Download
 --------
 
@@ -35,4 +55,3 @@ Para `i686` use:
 ```
 wget http://downloads.arduino.cc/arduino-1.6.5-r5-linux32.tar.xz
 ```
-
