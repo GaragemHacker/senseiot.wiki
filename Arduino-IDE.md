@@ -36,7 +36,3 @@ Para `i686` use:
 wget http://downloads.arduino.cc/arduino-1.6.5-r5-linux32.tar.xz
 ```
 
-Permissão
----------
-
-usermod -a -G <grupo> <seu_usuario>
