@@ -5,6 +5,7 @@ Com o lançamento da versão 1.6.4 o Arduino IDE adicionar suporte a placas de t
 ser feita pelo `Gerenciador de placas`. Este tutorial vai guiar você por este processo e ao
 final você terá suporte a programação e upload de firmware no seu Arduino IDE.
 
+Se você ainda não tem a versão mais nova (instale aqui)(Arduino-IDE).
 
 Arduino IDE
 -----------
