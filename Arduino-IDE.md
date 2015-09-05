@@ -61,3 +61,14 @@ Agora descompacte o IDE executando:
 ```
 tar xxvf arduino-1.6.5-r5-linux64.tar.xz
 ```
+
+Agora para que o comando `arduino` fique disponível no rode os seguintes comandos:
+
+```
+echo "export PATH=/home/wiliam/.local/arduino-1.6.5-r5:$PATH" >> ~/.bashrc
+source ~/.bashrc
+```
+
+Agora digite `arduino` e pressione <ENTER> para iniciar o IDE.
+
+Parabéns! Agora você tem a nova versão do Arduino IDE instalada!
