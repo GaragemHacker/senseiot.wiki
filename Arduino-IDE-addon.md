@@ -4,3 +4,23 @@ Arduino IDE addon
 Com o lançamento da versão 1.6.4 o Arduino IDE adicionar suporte a placas de terceiro pode
 ser feita pelo `Gerenciador de placas`. Este tutorial vai guiar você por este processo e ao
 final você terá suporte a programação e upload de firmware no seu Arduino IDE.
+
+
+Arduino IDE
+-----------
+
+Abra a IDE do Arduino, abra a janela de preferencias (File > Preferences).
+
+Adicione a seguinte linha:
+
+```
+http://arduino.esp8266.com/stable/package_esp8266com_index.json
+```
+
+No campo `Additional Boards Manager URLs:`.
+
+Agora abra a janela de Gerenciamento de placas (Tools > Boards > Boards Manager).
+
+Procure por `esp8266` e selecione `Instalar`.
+
+Documentação completa de como configurar o IDE do Arduino para [programar o ESP8266](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon).
