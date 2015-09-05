@@ -27,11 +27,11 @@ uname -i
 Para `x86_x64` use:
 
 ```
-https://www.arduino.cc/download_handler.php?f=/arduino-1.6.5-r5-linux64.tar.xz
+wget http://downloads.arduino.cc/arduino-1.6.5-r5-linux64.tar.xz
 ```
 
 Para `i686` use:
 
 ```
-https://www.arduino.cc/download_handler.php?f=/arduino-1.6.5-r5-linux32.tar.xz
+wget http://downloads.arduino.cc/arduino-1.6.5-r5-linux32.tar.xz
 ```
