@@ -28,4 +28,6 @@ Procure por `esp` e pressione `Instalar` como na figura abaixo:
 
 ![manager](https://raw.githubusercontent.com/Garagem-Hacker/senseiot/master/images/manager.png)
 
-Documentação completa de como configurar o IDE do Arduino para [programar o ESP8266](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon).
+[Baseado em installing-the-esp8266-arduino-addon](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon).
+
+Licenciado com: [Creative Commons CC BY-NC-SA 3.0](http://creativecommons.org/licenses/by-nc-sa/3.0/)
