@@ -10,7 +10,7 @@ Se você ainda não tem a versão mais nova [instale aqui](Arduino-IDE).
 Arduino IDE
 -----------
 
-Abra a IDE do Arduino, abra a janela de preferencias (File > Preferences).
+Abra a IDE do Arduino, abra a janela de preferencias (Arquivo > Preferências).
 
 Adicione a seguinte linha:
 
@@ -18,7 +18,9 @@ Adicione a seguinte linha:
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ```
 
-No campo `Additional Boards Manager URLs:`.
+No campo `Additional Boards Manager URLs:` como na imagem abaixo.
+
+
 
 Agora abra a janela de Gerenciamento de placas (Tools > Boards > Boards Manager).
 
