@@ -20,10 +20,12 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
 No campo `Additional Boards Manager URLs:` como na imagem abaixo.
 
-
+![preferencias](https://raw.githubusercontent.com/Garagem-Hacker/senseiot/master/images/preferencias.png)
 
 Agora abra a janela de Gerenciamento de placas (Tools > Boards > Boards Manager).
 
-Procure por `esp8266` e selecione `Instalar`.
+Procure por `esp` e pressione `Instalar` como na figura abaixo:
+
+![manager](https://raw.githubusercontent.com/Garagem-Hacker/senseiot/master/images/manager.png)
 
 Documentação completa de como configurar o IDE do Arduino para [programar o ESP8266](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon).
