@@ -69,3 +69,8 @@ source ~/.bashrc
 Agora digite `arduino` e pressione `<ENTER>` para iniciar o IDE.
 
 Parabéns! Agora você tem a nova versão do Arduino IDE instalada!
+
+Porta USB
+---------
+
+Para finalizar siga o seguinte [tutotial](Porta-USB)
