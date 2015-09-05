@@ -66,6 +66,6 @@ echo "export PATH=/home/wiliam/.local/arduino-1.6.5-r5:$PATH" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-Agora digite `arduino` e pressione <ENTER> para iniciar o IDE.
+Agora digite `arduino` e pressione `<ENTER>` para iniciar o IDE.
 
 Parabéns! Agora você tem a nova versão do Arduino IDE instalada!
