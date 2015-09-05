@@ -55,3 +55,9 @@ Para `i686` use:
 ```
 wget http://downloads.arduino.cc/arduino-1.6.5-r5-linux32.tar.xz
 ```
+
+Agora descompacte o IDE executando:
+
+```
+tar xxvf arduino-1.6.5-r5-linux64.tar.xz
+```
