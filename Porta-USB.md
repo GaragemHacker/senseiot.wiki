@@ -26,3 +26,8 @@ usb 3-2: FTDI USB Serial Device converter now attached to ttyUSB1
 ```
 
 Acima o conversor `USB` serial está comectado na porta `ttyUSB1`.
+
+Permissão
+---------
+
+usermod -a -G <grupo> <seu_usuario>
