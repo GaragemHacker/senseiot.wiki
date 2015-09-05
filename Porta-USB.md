@@ -30,4 +30,24 @@ Acima o conversor `USB` serial está comectado na porta `ttyUSB1`.
 Permissão
 ---------
 
-usermod -a -G <grupo> <seu_usuario>
+Para descobrir qual a grupo com permissão no porta serial use a informações que
+descobrimos acima para executar o seguinte comando:
+
+```
+ls -l /dev/ttyUSB1
+```
+
+O resultado abaixo mostra que o seu usuário deve fazer parte do grupo `dialout`
+para poder acessar `/dev/ttyUSB1`.
+
+```
+crw-rw---- 1 root dialout 188, 0 Set  5 15:19 /dev/ttyUSB1
+```
+
+Agora vamos adicionar seu usuário ao grupo, no nosso caso `dialout`.
+
+```
+usermod -a -G dialout <seu_usuario>
+```
+
+Se você não tem ideia qual é seu usuário corrente use o comando `users` para descobrir.
