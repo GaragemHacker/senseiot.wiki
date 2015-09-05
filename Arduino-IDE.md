@@ -1,7 +1,7 @@
 Arduino IDE
 ===========
 
-Aqui você vai aprender a instalar o Arduino IDE de forma manual e ter a ultima versão disponível.
+Aqui você vai aprender a instalar o Arduino IDE de forma manual e ter a ultima versão disponível instalada.
 
 Dependências
 ------------
